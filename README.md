@@ -1,6 +1,8 @@
-# resistor-color-app-privacy-policy
+# App Privacy Policies
 
-公開提供「電阻色碼助手」App 隱私權政策頁面的 GitHub Pages 專用 repo。
+GitHub Pages site for public privacy policy pages used by Android apps during Google Play submission.
 
-Public URL after Pages is enabled:
-- https://skynettw.github.io/resistor-color-app-privacy-policy/
+Published URLs:
+
+- Resistor Color Tutor: https://skynettw.github.io/resistor-color-app-privacy-policy/
+- EE Toolkit: https://skynettw.github.io/resistor-color-app-privacy-policy/ee-toolkit/
